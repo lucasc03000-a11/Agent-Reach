@@ -103,9 +103,10 @@ data,jogo,mercado,palpite,metodo,resultado,observacao
 2026-11-27,DEN @ UTAH,jogador,DeRozan abaixo 0.5 bolas de 3,frequencia na temporada,pendente,odd 1.29; 13 de 15
 2026-11-28,BKN @ CHA,total,abaixo 212.5,metodo_totais,pendente,odd 1.90; modelo 60% abaixo
 2026-11-28,PHI @ HOU,total,abaixo 219.5,metodo_totais,pendente,odd 1.92; modelo 59% abaixo
-2026-11-28,OKC @ MIL,total,abaixo 228.5,metodo_totais,pendente,odd 1.90; modelo 56% abaixo
+2026-11-28,OKC @ MIL,total,abaixo 223.5,metodo_totais,pendente,odd 1.87; modelo 59% abaixo (18h30: Herro/Kuzma/Jaquez fora; linha caiu de 228.5)
 2026-11-28,PHI @ HOU,jogador,Sengun acima 0.5 bolas de 3,frequencia na temporada,pendente,odd 1.66; 15 de 17
 2026-11-28,PHI @ HOU,vencedor,HOU vence,lado favorito,pendente,odd 1.17
-2026-11-28,IND @ CHI,handicap,CHI +6.5,lado favorito,pendente,odd 1.31
-2026-11-28,ORL @ WSH,handicap,ORL +4.5,lado favorito,pendente,odd 1.34
+2026-11-28,IND @ CHI,handicap,IND +6.5,lado favorito,pendente,odd 1.39 (18h30: Giddey em duvida; favorito virou IND)
+2026-11-28,ORL @ WSH,handicap,ORL +2.5,lado favorito,pendente,odd 1.33 (18h30: Anthony Davis e Anthony Black fora)
 2026-11-28,PHI @ HOU,jogador,Amen Thompson acima 14.5 pontos,escolha do usuario (fora da regra),pendente,odd 1.63 Stake; 13 de 18
+2026-11-28,BKN @ CHA,handicap,CHA +1.5,lado favorito,pendente,odd 1.34
