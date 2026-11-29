@@ -6,11 +6,11 @@ Uso:  python3 analise_dia.py PASTA_DAS_ODDS AAAAMMDD
 
 PASTA_DAS_ODDS tem, para cada jogo, main_<slug>.txt e players_<slug>.txt (texto da
 página do site, salvo por odds_site.js). Regras aplicadas (ver LICOES.md):
-  - totais: só o lado indicado pelo método de totais;
-  - totais: só na linha principal e quando o método passa de 54% para um lado;
+  - totais: só na linha principal e quando o método novo (com desfalques) passa de
+    54% para um lado; confiança alta quando o método antigo concorda;
   - lado favorito: vencedor ou handicap a favor do favorito (odd 1,30+), o de melhor valor;
-  - jogadores: só quando o lado bateu em 80%+ dos jogos da temporada e em 8+ dos
-    últimos 10, com 28+ minutos nos últimos 5 jogos e odd 1,60+.
+  - jogadores: só informativo (modelo_jogadores.py). No teste com odds reais do site,
+    nem o modelo nem a regra dos 80% superaram as chances da casa.
 """
 import glob
 import json
@@ -23,7 +23,9 @@ import urllib.request
 from statistics import NormalDist
 
 import algoritmo as A
+import desfalques as DF
 import metodo_totais as M
+import modelo_jogadores as MJ
 
 P = NormalDist().cdf
 SITE = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
@@ -115,10 +117,25 @@ def main(pasta, dia):
     extra = [dict(jogo_id=f"x{k}", data="9999-12-31", temporada=jogos[-1]["temporada"], visitante=g["v"], mandante=g["h"],
                   pts_v=0, pts_m=0, total=0, total_linha=g["T"], linha_mandante=0.0, margem=0)
              for k, g in enumerate(espn.values()) if g["T"]]
-    sinais = M.montar_sinais(jogos + extra)
+    desf, est_d, rec_d = DF.calcular(com_estado=True)
+    fora = {}
+    for g in espn.values():
+        for t in (g["h"], g["v"]):
+            fora[t] = {norm(x.rsplit(" (", 1)[0]) for x in g["les"].get(t, []) if x.endswith("(fora)")}
+    for k, g in enumerate(espn.values()):
+        for t in (g["h"], g["v"]):
+            desf[(f"x{k}", t)] = (DF.hoje(est_d, t, fora[t]), sum(rec_d[t]) / len(rec_d[t]) if rec_d[t] else 0.0)
+    sinais = M.montar_sinais(jogos + extra, desf)
     treino = [l for l in sinais if l["g"]["data"] < "9999" and l["pronto"]]
     modelo = M.treinar([l["x"] for l in treino], [l["y"] for l in treino])
+    antigo = M.treinar([l["x"][:4] for l in treino], [l["y"] for l in treino])
     p_acima = {l["g"]["mandante"]: M.prever(modelo, l["x"]) for l in sinais if l["g"]["data"] == "9999-12-31"}
+    p_antigo = {l["g"]["mandante"]: M.prever(antigo, l["x"][:4]) for l in sinais if l["g"]["data"] == "9999-12-31"}
+    aus = {l["g"]["mandante"]: l["x"][4:] for l in sinais if l["g"]["data"] == "9999-12-31"}
+    jj, pj, oj = MJ.carregar()
+    _, coef = MJ.modelo_treinado(jj, pj, oj)
+    est_j = MJ.estado_atual(jj, pj, oj)
+    CHAVE = {"PTS": "pts", "REB": "reb", "AST": "ast", "3PM": "tpm", "STL": "stl"}
     cache, resumo = {}, []
     for arq in sorted(glob.glob(os.path.join(pasta, "main_*.txt"))):
         slug = os.path.basename(arq)[5:-4]
@@ -144,7 +161,7 @@ def main(pasta, dia):
                 opcoes.append((f"{time} {x:+.1f}", pr, odd))
         melhor_v = max(opcoes, key=lambda o: o[1] * o[2])
         print(f"  lado favorito: melhor = {melhor_v[0]} a {melhor_v[2]} (chance {melhor_v[1]:.0%}, ev {(melhor_v[1] * melhor_v[2] - 1) * 100:+.0f}%)")
-        resumo.append(("vencedor", f"{v} @ {h}", melhor_v[0], melhor_v[2], melhor_v[1]))
+        resumo.append(("lado favorito, sem valor comprovado", f"{v} @ {h}", melhor_v[0], melhor_v[2], melhor_v[1]))
         pa = p_acima.get(h, 0.5); lado = "acima" if pa > 0.5 else "abaixo"
         melhor = None
         escada = escada_total(L)
@@ -153,41 +170,33 @@ def main(pasta, dia):
             media = T + NormalDist().inv_cdf(pa) * sdT
             pr = (1 - P((lin - media) / sdT)) if lado == "acima" else P((lin - media) / sdT)
             melhor = (lin, pr, oa if lado == "acima" else ob)
+        pant = p_antigo.get(h, 0.5)
+        concorda = (pant - 0.5) * (pa - 0.5) > 0 and max(pant, 1 - pant) >= 0.54   # teste: 57,7% quando os dois passam de 54%
+        print(f"  total: método novo {pa:.0%} acima, antigo {pant:.0%} acima | pontos de titulares fora hoje: {aus.get(h, [0])[0]:.0f} "
+              f"(diferença para os últimos 5 jogos: {aus.get(h, [0, 0])[1]:+.0f})")
         if melhor and max(pa, 1 - pa) >= 0.54:
-            print(f"  total (método {pa:.0%} acima): melhor = {lado} de {melhor[0]} a {melhor[2]} (chance {melhor[1]:.0%}, ev {(melhor[1] * melhor[2] - 1) * 100:+.0f}%)")
-            resumo.append(("total", f"{v} @ {h}", f"{lado} de {melhor[0]}", melhor[2], melhor[1]))
+            conf = "alta" if concorda else "média"
+            print(f"  TOTAL ({conf}): {lado} de {melhor[0]} a {melhor[2]} (chance {melhor[1]:.0%}, ev {(melhor[1] * melhor[2] - 1) * 100:+.0f}%)")
+            resumo.append((f"total/{conf}", f"{v} @ {h}", f"{lado} de {melhor[0]}", melhor[2], melhor[1]))
         pp = os.path.join(pasta, f"players_{slug}.txt")
         if not os.path.exists(pp):
             continue
         for nome, m, lin, oa, ob in props(linhas_txt(pp)):
-            a = jog.get(norm(nome))
-            if not a:
+            key = (norm(nome), h, v)
+            if key not in cache:
+                cache[key] = MJ.prever_hoje(est_j, norm(nome), (h, v), fora.get(h, set()) | fora.get(v, set()), g["S"], h)
+            pr = cache[key]
+            if not pr or pr["min"] < 20:
                 continue
-            if a["jogador_id"] not in cache:
-                d = baixar(GAMELOG.format(a["jogador_id"])); n, ev, rows = d["names"], d["events"], []
-                for t in d["seasonTypes"]:
-                    if "Regular" not in t["displayName"]:
-                        continue
-                    for c in t["categories"]:
-                        for e in c.get("events", []):
-                            s = dict(zip(n, e["stats"]))
-                            rows.append((ev[e["eventId"]]["gameDate"], {"PTS": int(s["points"]), "REB": int(s["totalRebounds"]),
-                                         "AST": int(s["assists"]), "STL": int(s["steals"]),
-                                         "3PM": int(s["threePointFieldGoalsMade-threePointFieldGoalsAttempted"].split("-")[0]),
-                                         "MIN": float(s["minutes"])}))
-                    break   # só a temporada mais recente
-                rows.sort(key=lambda r: r[0]); cache[a["jogador_id"]] = [r[1] for r in rows]
-            jg = cache[a["jogador_id"]]
-            if len(jg) < 8:
-                continue
-            vals = [x[m] for x in jg]; minutos = st.mean(x["MIN"] for x in jg[-5:])
+            s_ = CHAVE[m]
             for lado_p, odd in (("acima", oa), ("abaixo", ob)):
-                ok = [(x > lin) if lado_p == "acima" else (x < lin) for x in vals]
-                ps, r10 = sum(ok) / len(ok), sum(ok[-10:])
-                if ps >= 0.8 and r10 >= 8 and minutos >= 28 and odd >= 1.60:
-                    pr = 0.6 * ps + 0.4 * (1 / odd) / 1.05
-                    print(f"  JOGADOR: {nome} {lado_p} de {lin} {NOMES[m]} a {odd} | temporada {sum(ok)}/{len(ok)}, últimos 10 {r10}/10, média {st.mean(vals):.1f}, {minutos:.0f} min")
-                    resumo.append(("jogador", f"{v} @ {h}", f"{nome} {lado_p} de {lin} {NOMES[m]}", odd, pr))
+                pc, media_prev = MJ.chance(pr, s_, coef, lin, lado_p)
+                if pc >= 0.62 and pc * odd >= 1.10 and odd >= 1.50:
+                    print(f"  jogador (só informativo): {nome} {lado_p} de {lin} {NOMES[m]} a {odd} | chance {pc:.0%}, ev {(pc * odd - 1) * 100:+.0f}% | "
+                          f"previsto {media_prev:.1f} em {pr['min']:.0f} min como {'titular' if pr['papel'] else 'reserva'}"
+                          + (f", {pr['ausentes']} titular(es) do time fora" if pr["ausentes"] else ""))
+                    # não entra no resumo: no teste com odds reais (25 a 28/11, ~1.200 linhas) nem este
+                    # modelo nem a regra dos 80% superaram as chances da casa (ver LICOES.md)
     print("\n### RESUMO")
     for r in sorted(resumo, key=lambda r: -r[4] * r[3]):
         print(f"  [{r[0]}] {r[1]}: {r[2]} @ {r[3]} (chance ~{r[4]:.0%}, ev {(r[4] * r[3] - 1) * 100:+.0f}%)")

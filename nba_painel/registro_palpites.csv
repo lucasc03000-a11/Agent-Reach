@@ -118,3 +118,6 @@ data,jogo,mercado,palpite,metodo,resultado,observacao
 2026-11-29,DEN @ TOR,jogador,Jakob Poeltl abaixo 9.5 rebotes,frequencia na temporada,pendente,odd 1.70; 13 de 16
 2026-11-29,MIN @ SAC,jogador,Ayo Dosunmu abaixo 5.5 assistencias,frequencia na temporada,pendente,odd 1.64; 16 de 20
 2026-11-29,DEN @ TOR,jogador,Allen Graves abaixo 10.5 pontos,frequencia na temporada,pendente,odd 1.89; 15 de 18
+2026-11-29,MIN @ SAC,total,abaixo 220.5,metodo_totais novo (desfalques),pendente,odd 1.92; novo 60% abaixo; confianca media
+2026-11-29,PHX @ UTAH,total,abaixo 221.5,metodo_totais novo (desfalques),pendente,odd 1.89; novo 60% abaixo; confianca media
+2026-11-29,LAC @ GS,total,abaixo 215.5,metodo_totais novo (desfalques),pendente,odd 1.90; novo 55% abaixo; confianca media

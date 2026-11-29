@@ -61,3 +61,35 @@ Regras novas (aplicadas em `analise_dia.py`, rodado por `rodar_dia.sh AAAAMMDD P
 - Jogador pela regra: Sengun bola de 3 ❌ (0 de 2; tentou poucas, como alertado). Fora da regra: Amen 14,5 ✅ (20).
 - Lição: a regra dos 80% em linhas de 0,5 depende do volume de tentativas; Sengun tenta ~2 bolas de 3 por jogo, chance real ~75%, não 88%.
 - Lição: desfalques do lado mais fraco (Bucks sem Herro, Kuzma e Jaquez) não garantem o favorito; o Thunder também estava sem Jalen Williams.
+
+## Melhorias de 29/11 (testadas antes de usar)
+
+Dados novos: 4 temporadas de jogos (3.980) e estatísticas de cada jogador em cada jogo
+(`boxscores.py`, ~104 mil linhas). As temporadas 2023-24 e 2024-25 vieram sem linhas das
+casas na ESPN, então servem para treinar o modelo de jogadores, não para testar totais.
+
+**Totais com desfalques** (`desfalques.py` + `metodo_totais.py`): dois sinais novos, os
+pontos dos titulares fora hoje e a diferença para os 5 jogos anteriores (a forma recente
+foi feita com outro elenco). Teste dia a dia em 903 jogos com linha:
+
+| Regra | Apostas | Acerto | Lucro por aposta (odd 1,87) |
+|---|---|---|---|
+| Antigo, 54%+ | 499 | 54,9% | +2,7% |
+| Novo, 54%+ | 597 | 56,8% | +6,2% |
+| Os dois passam de 54% e concordam | 338 | 57,7% | +7,9% |
+
+Ressalva: na temporada atual (208 jogos) o novo ficou pior que o antigo; na passada
+(695 jogos), melhor. A amostra maior favorece o novo. No histórico, "titular fora" é
+quem não jogou, o que inclui alguns cortes de última hora que não se sabia antes.
+
+**Handicap com desfalques**: 49,7% contra o handicap da ESPN em 903 jogos. Sem valor;
+o lado favorito fica só como complemento, não como aposta.
+
+**Jogadores** (`modelo_jogadores.py`): minutos pelo papel (titular ou reserva), colegas
+fora, risco de goleada e chance calibrada. Contra linhas "de mentira" (média recente),
+erra menos que a regra dos 80% em todas as estatísticas e a chance prevista bate com o
+real (70-75% previsto → 73,8% real). Mas contra as **odds reais do VelvetSpin** de 25,
+27 e 28/11 (~1.200 linhas), as chances da casa previram melhor que o modelo (log-loss
+0,677 contra 0,699) e as apostas indicadas perderam (−4,6% por aposta). A regra dos 80%
+acertou 2 de 7 no mesmo período. Conclusão: por enquanto, apostas de jogadores não têm
+vantagem comprovada; o modelo fica só como informação (minutos e média prevista).

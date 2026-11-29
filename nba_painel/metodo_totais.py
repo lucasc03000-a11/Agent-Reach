@@ -31,8 +31,18 @@ def carregar():
     return sorted(jogos, key=lambda g: (g["data"], g["jogo_id"]))
 
 
-def montar_sinais(jogos):
-    """Calcula, para cada jogo, os sinais conhecidos antes dele."""
+DESF = None
+
+
+def montar_sinais(jogos, desf=None):
+    """Calcula, para cada jogo, os sinais conhecidos antes dele.
+    desf: {(jogo_id, time): (pontos ausentes hoje, média ausente nos 5 anteriores)}."""
+    global DESF
+    if desf is None:
+        if DESF is None:
+            import desfalques
+            DESF = desfalques.calcular()
+        desf = DESF
     ef = defaultdict(lambda: 114.0)       # média móvel de pontos feitos
     es = defaultdict(lambda: 114.0)       # média móvel de pontos sofridos
     ult = defaultdict(lambda: deque(maxlen=5))   # totais dos últimos 5 jogos
@@ -56,7 +66,8 @@ def montar_sinais(jogos):
         pronto = n[h] >= 5 and n[v] >= 5
         linhas.append({
             "g": g, "pronto": pronto,
-            "x": [proj - g["total_linha"], rec - g["total_linha"], b2b, vies],
+            "x": [proj - g["total_linha"], rec - g["total_linha"], b2b, vies]
+                 + list(sinal_desfalque(desf, g)),
             "y": 1 if g["total"] > g["total_linha"] else 0,
         })
         for t, f, s in ((h, g["pts_m"], g["pts_v"]), (v, g["pts_v"], g["pts_m"])):
@@ -64,6 +75,15 @@ def montar_sinais(jogos):
             ult[t].append(g["total"]); ultimo_dia[t] = d; n[t] += 1
         residuos.append((d, g["total"] - g["total_linha"]))
     return linhas
+
+
+def sinal_desfalque(desf, g):
+    """(pontos ausentes hoje nos dois times, diferença para os 5 jogos anteriores)."""
+    a = [desf.get((g["jogo_id"], t)) for t in (g["mandante"], g["visitante"])]
+    if None in a:
+        return 0.0, 0.0
+    hoje = a[0][0] + a[1][0]
+    return hoje, hoje - (a[0][1] + a[1][1])
 
 
 def treinar(X, y, l2=1.0, iters=300, lr=0.1):
