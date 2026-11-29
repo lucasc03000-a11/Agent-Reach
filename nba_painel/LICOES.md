@@ -93,3 +93,14 @@ real (70-75% previsto → 73,8% real). Mas contra as **odds reais do VelvetSpin*
 0,677 contra 0,699) e as apostas indicadas perderam (−4,6% por aposta). A regra dos 80%
 acertou 2 de 7 no mesmo período. Conclusão: por enquanto, apostas de jogadores não têm
 vantagem comprovada; o modelo fica só como informação (minutos e média prevista).
+
+## Linhas seguras de jogadores (`linhas_seguras.py`), testado em 29/11
+
+Regra: a linha mais alta em que o modelo calibrado dá 88%+, o jogador passou em 85%+ dos
+jogos da temporada e em 9 dos últimos 10, com 26+ minutos previstos. Teste sem olhar o
+futuro nas temporadas 2025-26 e 2026-27 (só jogos em que o jogador entrou):
+11.980 linhas, **96,0% de acerto** (pontos 96,2%, rebotes 96,1%, assistências 95,1%,
+bolas de 3 96,1%). Múltiplas de jogadores diferentes no mesmo dia: 2 pernas 92%,
+3 pernas 88%, 4 pernas 85%, 5 pernas 81%.
+A odd justa de cada perna fica perto de 1,04; só vale se a casa pagar mais que isso
+(em múltipla de n pernas, odd total acima de 1/0,96^n).
