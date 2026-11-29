@@ -109,7 +109,8 @@ def main(pasta, dia):
         les = {b["team"]["abbreviation"]: [f"{i['athlete']['displayName']} ({'fora' if str(i.get('status')).startswith('Out') else 'dúvida'})"
                                            for i in b.get("injuries", [])] for b in s.get("injuries") or []}
         espn[norm(t["home"]["displayName"])] = dict(h=t["home"]["abbreviation"], v=t["away"]["abbreviation"],
-                                                    S=pc.get("spread"), T=pc.get("overUnder"), les=les, hora=e["date"])
+                                                    S=pc.get("spread"), T=pc.get("overUnder"), les=les, hora=e["date"],
+                                                    apelidos=[norm(t[x]["displayName"]).split()[-1] for x in ("home", "away")])
     # sinais do método de totais para os jogos do dia
     extra = [dict(jogo_id=f"x{k}", data="9999-12-31", temporada=jogos[-1]["temporada"], visitante=g["v"], mandante=g["h"],
                   pts_v=0, pts_m=0, total=0, total_linha=g["T"], linha_mandante=0.0, margem=0)
@@ -123,11 +124,13 @@ def main(pasta, dia):
         slug = os.path.basename(arq)[5:-4]
         L = linhas_txt(arq)
         nome_casa = norm(" ".join(slug.split("-")[:-1]))
-        g = next((v for k, v in espn.items() if nome_casa.startswith(k) or k in nome_casa), None)
+        g = next((v for k, v in espn.items() if nome_casa.startswith(k) and all(a in slug for a in v["apelidos"])), None)
         if not g or g["T"] is None:
             continue
         h, v, mu, T = g["h"], g["v"], -g["S"], g["T"]
         print(f"\n=== {v} @ {h} | ESPN: {h} {g['S']:+} · total {T} | lesões: {g['les']}")
+        if "Vencedor (incl. prolongamento)" not in L:
+            print("  sem mercado de vencedor no site (jogo ao vivo ou fora do ar)"); continue
         ml = vencedor(L); pm = 1 - P(-mu / sdM)
         print(f"  vencedor: {h} {ml[0]} (chance {pm:.0%}, ev {(pm * ml[0] - 1) * 100:+.0f}%) | {v} {ml[1]} (chance {1 - pm:.0%}, ev {((1 - pm) * ml[1] - 1) * 100:+.0f}%)")
         # lado favorito: vencedor ou handicap a favor dele (mais chance), escolhendo o de melhor valor com odd >= 1.30
