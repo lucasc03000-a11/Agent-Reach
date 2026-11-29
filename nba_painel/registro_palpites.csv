@@ -121,3 +121,23 @@ data,jogo,mercado,palpite,metodo,resultado,observacao
 2026-11-29,MIN @ SAC,total,abaixo 220.5,metodo_totais novo (desfalques),pendente,odd 1.92; novo 60% abaixo; confianca media
 2026-11-29,PHX @ UTAH,total,abaixo 221.5,metodo_totais novo (desfalques),pendente,odd 1.89; novo 60% abaixo; confianca media
 2026-11-29,LAC @ GS,total,abaixo 215.5,metodo_totais novo (desfalques),pendente,odd 1.90; novo 55% abaixo; confianca media
+2026-11-29,MIN @ SAC,jogador,Ayo Dosunmu abaixo 6.5 assistencias,linha alternativa (principal 5.5),pendente,odd ~1.33; temporada 85%; ult10 9/10; modelo 82%
+2026-11-29,MIN @ SAC,jogador,Jaden McDaniels acima 4.5 rebotes,linha alternativa (principal 5.5),pendente,odd ~1.35; temporada 90%; ult10 9/10; modelo 68%
+2026-11-29,MIA @ CLE,jogador,Bam Adebayo abaixo 4.5 assistencias,linha alternativa (principal 3.5),pendente,odd ~1.36; temporada 94%; ult10 9/10; modelo 72%
+2026-11-29,MIA @ CLE,jogador,James Harden abaixo 8.5 assistencias,linha alternativa (principal 7.5),pendente,odd ~1.38; temporada 83%; ult10 8/10; modelo 73%
+2026-11-29,PHX @ UTAH,jogador,Devin Booker abaixo 4.5 rebotes,linha alternativa (principal 3.5),pendente,odd ~1.33; temporada 83%; ult10 8/10; modelo 78%
+2026-11-29,PHX @ UTAH,jogador,Darryn Peterson abaixo 5.5 rebotes,linha alternativa (principal 4.5),pendente,odd ~1.35; temporada 75%; ult10 7/10; modelo 67%
+2026-11-29,DEN @ TOR,jogador,Scottie Barnes abaixo 7.5 assistencias,linha alternativa (principal 6.5),pendente,odd ~1.35; temporada 85%; ult10 8/10; modelo 73%
+2026-11-29,DEN @ TOR,jogador,Aaron Gordon abaixo 1.5 bolas de 3,linha alternativa (principal 1.5),pendente,odd 1.43; temporada 76%; ult10 9/10; modelo 77%
+2026-11-29,BOS @ SA,jogador,Derrick White abaixo 4.5 rebotes,linha alternativa (principal 3.5),pendente,odd ~1.33; temporada 83%; ult10 9/10; modelo 73%
+2026-11-29,BOS @ SA,jogador,Devin Vassell abaixo 2.5 bolas de 3,linha alternativa (principal 1.5),pendente,odd ~1.41; temporada 78%; ult10 7/10; modelo 68%
+2026-11-29,LAC @ GS,jogador,Yaxel Lendeborg abaixo 2.5 bolas de 3,linha alternativa (principal 1.5),pendente,odd ~1.36; temporada 84%; ult10 9/10; modelo 71%
+2026-11-29,LAC @ GS,jogador,Brandin Podziemski abaixo 6.5 rebotes,linha alternativa (principal 5.5),pendente,odd ~1.37; temporada 76%; ult10 8/10; modelo 76%
+2026-11-29,ORL @ DET,jogador,Ausar Thompson abaixo 2.5 roubos,linha alternativa (principal 1.5),pendente,odd ~1.39; temporada 88%; ult10 8/10; modelo 67%
+2026-11-29,ORL @ DET,jogador,Kevin Huerter abaixo 2.5 bolas de 3,linha alternativa (principal 1.5),pendente,odd ~1.32; temporada 83%; ult10 8/10; modelo 70%
+2026-11-29,ATL @ NY,jogador,Onyeka Okongwu abaixo 2.5 bolas de 3,linha alternativa (principal 1.5),pendente,odd ~1.39; temporada 83%; ult10 8/10; modelo 65%
+2026-11-29,ATL @ NY,jogador,Jalen Brunson abaixo 7.5 assistencias,linha alternativa (principal 6.5),pendente,odd ~1.59; temporada 79%; ult10 7/10; modelo 66%
+2026-11-29,NO @ POR,jogador,Toumani Camara abaixo 5.5 rebotes,linha alternativa (principal 4.5),pendente,odd ~1.43; temporada 79%; ult10 7/10; modelo 69%
+2026-11-29,NO @ POR,jogador,Zion Williamson abaixo 6.5 rebotes,linha alternativa (principal 5.5),pendente,odd ~1.38; temporada 78%; ult10 7/10; modelo 70%
+2026-11-29,LAL @ MEM,jogador,Austin Reaves abaixo 4.5 rebotes,linha alternativa (principal 3.5),pendente,odd ~1.41; temporada 77%; ult10 7/10; modelo 65%
+2026-11-29,LAL @ MEM,jogador,Cedric Coward acima 6.5 rebotes,linha alternativa (principal 7.5),pendente,odd ~1.62; temporada 79%; ult10 7/10; modelo 59%
