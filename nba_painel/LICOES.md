@@ -53,3 +53,11 @@ Regras novas (aplicadas em `analise_dia.py`, rodado por `rodar_dia.sh AAAAMMDD P
 - Lado favorito: vencedor ou handicap que aumenta a chance do favorito, com odd 1,30+, o de melhor valor.
 - Jogadores: 80%+ na temporada, 8+ nos últimos 10, 28+ minutos nos últimos 5 jogos e odd 1,60+ (corta os "abaixo de 1,5 roubos" a 1,40, que um único lance derruba).
 - Preferir apostas simples a múltiplas grandes.
+
+## 28/11 (R$ 100 cada, odds do VelvetSpin)
+
+- Totais pelo método: 0 de 3 (Nets x Hornets 234, Thunder x Bucks 230, 76ers x Rockets 224) → −R$ 300. Placar dos totais desde 24/11: 9 de 13.
+- Lado favorito: 3 de 5 (Magic +2,5, Pacers +6,5, Rockets ✅; Hornets +1,5 e Thunder ❌) → −R$ 111.
+- Jogador pela regra: Sengun bola de 3 ❌ (0 de 2; tentou poucas, como alertado). Fora da regra: Amen 14,5 ✅ (20).
+- Lição: a regra dos 80% em linhas de 0,5 depende do volume de tentativas; Sengun tenta ~2 bolas de 3 por jogo, chance real ~75%, não 88%.
+- Lição: desfalques do lado mais fraco (Bucks sem Herro, Kuzma e Jaquez) não garantem o favorito; o Thunder também estava sem Jalen Williams.

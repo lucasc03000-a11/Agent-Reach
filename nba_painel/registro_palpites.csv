@@ -101,12 +101,12 @@ data,jogo,mercado,palpite,metodo,resultado,observacao
 2026-11-27,MIA @ NY,jogador,Bam Adebayo abaixo 1.5 bolas de 3,frequencia na temporada,certo,odd 1.44; 14 de 17
 2026-11-27,MIA @ NY,jogador,Josh Hart abaixo 9.5 rebotes,frequencia na temporada,certo,odd 1.96; 13 de 15
 2026-11-27,DEN @ UTAH,jogador,DeRozan abaixo 0.5 bolas de 3,frequencia na temporada,pendente,odd 1.29; 13 de 15
-2026-11-28,BKN @ CHA,total,abaixo 212.5,metodo_totais,pendente,odd 1.90; modelo 60% abaixo
-2026-11-28,PHI @ HOU,total,abaixo 219.5,metodo_totais,pendente,odd 1.92; modelo 59% abaixo
-2026-11-28,OKC @ MIL,total,abaixo 223.5,metodo_totais,pendente,odd 1.87; modelo 59% abaixo (18h30: Herro/Kuzma/Jaquez fora; linha caiu de 228.5)
-2026-11-28,PHI @ HOU,jogador,Sengun acima 0.5 bolas de 3,frequencia na temporada,pendente,odd 1.66; 15 de 17
-2026-11-28,PHI @ HOU,vencedor,HOU vence,lado favorito,pendente,odd 1.17
-2026-11-28,IND @ CHI,handicap,IND +6.5,lado favorito,pendente,odd 1.39 (18h30: Giddey em duvida; favorito virou IND)
-2026-11-28,ORL @ WSH,handicap,ORL +2.5,lado favorito,pendente,odd 1.33 (18h30: Anthony Davis e Anthony Black fora)
-2026-11-28,PHI @ HOU,jogador,Amen Thompson acima 14.5 pontos,escolha do usuario (fora da regra),pendente,odd 1.63 Stake; 13 de 18
-2026-11-28,BKN @ CHA,handicap,CHA +1.5,lado favorito,pendente,odd 1.34
+2026-11-28,BKN @ CHA,total,abaixo 212.5,metodo_totais,errou,odd 1.90; modelo 60% abaixo; 234 pontos
+2026-11-28,PHI @ HOU,total,abaixo 219.5,metodo_totais,errou,odd 1.92; modelo 59% abaixo; 224 pontos
+2026-11-28,OKC @ MIL,total,abaixo 223.5,metodo_totais,errou,odd 1.87; modelo 59% abaixo (18h30: Herro/Kuzma/Jaquez fora; linha caiu de 228.5); 230 pontos
+2026-11-28,PHI @ HOU,jogador,Sengun acima 0.5 bolas de 3,frequencia na temporada,errou,odd 1.66; 15 de 17; 0 de 2 bolas de 3
+2026-11-28,PHI @ HOU,vencedor,HOU vence,lado favorito,acertou,odd 1.17; HOU 131 x 93
+2026-11-28,IND @ CHI,handicap,IND +6.5,lado favorito,acertou,odd 1.39 (18h30: Giddey em duvida; favorito virou IND); IND perdeu por 1 (107 x 108)
+2026-11-28,ORL @ WSH,handicap,ORL +2.5,lado favorito,acertou,odd 1.33 (18h30: Anthony Davis e Anthony Black fora); ORL 116 x 91
+2026-11-28,PHI @ HOU,jogador,Amen Thompson acima 14.5 pontos,escolha do usuario (fora da regra),acertou,odd 1.63 Stake; 13 de 18; 20 pontos
+2026-11-28,BKN @ CHA,handicap,CHA +1.5,lado favorito,errou,odd 1.34; CHA perdeu por 2 (116 x 118)
