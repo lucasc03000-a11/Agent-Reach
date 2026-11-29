@@ -10,4 +10,5 @@ node odds_site.js "$OUT" $SLUGS
 python3 historico.py >/dev/null
 python3 boxscores.py >/dev/null
 python3 coletor.py --hoje "$DIA" >/dev/null 2>&1 || true
+python3 guardar_odds.py "$OUT" || true
 python3 analise_dia.py "$OUT" "$DIA"
