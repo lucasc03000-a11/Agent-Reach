@@ -110,3 +110,11 @@ Palpites em linha alternativa (uma acima/abaixo da principal) saem do painel e
 do registro: não são apostados e inflavam a taxa de acerto. Jogador só entra
 na linha principal ofertada pela casa, com a odd real. `linhas_alternativas.py`
 fica no repositório apenas como ferramenta de consulta.
+
+## Resultado final 29/11 (sem linhas alternativas): 13 acertos, 8 erros (62%)
+- Totais 4-2: acertaram PHX@UTAH u221.5 (217), DEN@TOR u223.5 (223), LAC@GS u215.5 (208),
+  MIN@SAC u220.5 (214); erraram LAL@MEM o229.5 (198) e ORL@DET u205.5 (209).
+  Os 3 unders do modelo novo (desfalques) foram 3-0; o "acima" do LAL@MEM errou por 31.
+- Vencedores (opinião) 6-4: MIA, LAL, SA, POR, GS, MIN certos; PHX, DET, NY, DEN errados.
+- Jogadores linha da casa 3-1: Barnes, Poeltl, Graves certos; Dosunmu u5.5 ast errou (6,
+  duas assistências no lixo do 4º quarto). Handicap CLE +1.5 errou.

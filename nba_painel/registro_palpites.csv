@@ -116,9 +116,9 @@ data,jogo,mercado,palpite,metodo,resultado,observacao
 2026-11-29,MIA @ CLE,handicap,CLE +1.5,lado favorito,errou,odd 1.75; MIA 124 x 119 CLE
 2026-11-29,DEN @ TOR,jogador,Scottie Barnes abaixo 6.5 assistencias,frequencia na temporada,acertou,odd 1.64; 11 de 13; fez 4
 2026-11-29,DEN @ TOR,jogador,Jakob Poeltl abaixo 9.5 rebotes,frequencia na temporada,acertou,odd 1.70; 13 de 16; fez 7
-2026-11-29,MIN @ SAC,jogador,Ayo Dosunmu abaixo 5.5 assistencias,frequencia na temporada,pendente,odd 1.64; 16 de 20
+2026-11-29,MIN @ SAC,jogador,Ayo Dosunmu abaixo 5.5 assistencias,frequencia na temporada,errou,odd 1.64; 16 de 20; fez 6
 2026-11-29,DEN @ TOR,jogador,Allen Graves abaixo 10.5 pontos,frequencia na temporada,acertou,odd 1.89; 15 de 18; fez 7
-2026-11-29,MIN @ SAC,total,abaixo 220.5,metodo_totais novo (desfalques),pendente,odd 1.92; novo 60% abaixo; confianca media
+2026-11-29,MIN @ SAC,total,abaixo 220.5,metodo_totais novo (desfalques),acertou,odd 1.92; novo 60% abaixo; confianca media; total 214
 2026-11-29,PHX @ UTAH,total,abaixo 221.5,metodo_totais novo (desfalques),acertou,odd 1.89; novo 60% abaixo; confianca media; total 217
 2026-11-29,LAC @ GS,total,abaixo 215.5,metodo_totais novo (desfalques),acertou,odd 1.90; novo 55% abaixo; confianca media; total 208
 2026-11-29,MIA @ CLE,vencedor,MIA vence,opiniao (escalacao + fase),acertou,odd 1.91; ~52%; MIA 124 x 119 CLE
@@ -130,4 +130,4 @@ data,jogo,mercado,palpite,metodo,resultado,observacao
 2026-11-29,DEN @ TOR,vencedor,DEN vence,opiniao (escalacao + fase),errou,odd 1.67; ~62%; DEN 105 x 118 TOR
 2026-11-29,NO @ POR,vencedor,POR vence,opiniao (escalacao + fase),acertou,odd 1.21; ~77%; NO 109 x 112 POR
 2026-11-29,LAC @ GS,vencedor,GS vence,opiniao (escalacao + fase),acertou,odd 1.67; ~54%; LAC 103 x 105 GS
-2026-11-29,MIN @ SAC,vencedor,MIN vence,opiniao (escalacao + fase),pendente,odd 1.27; ~70%
+2026-11-29,MIN @ SAC,vencedor,MIN vence,opiniao (escalacao + fase),acertou,odd 1.27; ~70%; MIN 116 x 98 SAC
