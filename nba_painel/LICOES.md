@@ -104,3 +104,9 @@ bolas de 3 96,1%). Múltiplas de jogadores diferentes no mesmo dia: 2 pernas 92%
 3 pernas 88%, 4 pernas 85%, 5 pernas 81%.
 A odd justa de cada perna fica perto de 1,04; só vale se a casa pagar mais que isso
 (em múltipla de n pernas, odd total acima de 1/0,96^n).
+
+## Regra (30/11): só linha da casa nos palpites de jogador
+Palpites em linha alternativa (uma acima/abaixo da principal) saem do painel e
+do registro: não são apostados e inflavam a taxa de acerto. Jogador só entra
+na linha principal ofertada pela casa, com a odd real. `linhas_alternativas.py`
+fica no repositório apenas como ferramenta de consulta.
