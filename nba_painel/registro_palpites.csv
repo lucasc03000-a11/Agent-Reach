@@ -131,19 +131,19 @@ data,jogo,mercado,palpite,metodo,resultado,observacao
 2026-11-29,NO @ POR,vencedor,POR vence,opiniao (escalacao + fase),acertou,odd 1.21; ~77%; NO 109 x 112 POR
 2026-11-29,LAC @ GS,vencedor,GS vence,opiniao (escalacao + fase),acertou,odd 1.67; ~54%; LAC 103 x 105 GS
 2026-11-29,MIN @ SAC,vencedor,MIN vence,opiniao (escalacao + fase),acertou,odd 1.27; ~70%; MIN 116 x 98 SAC
-2026-11-30,WSH @ CHA,total,abaixo 213.5,metodo_totais novo (desfalques),pendente,odd 1.91; novo 59% abaixo; confianca alta
-2026-11-30,DEN @ DET,total,abaixo 218.5,metodo_totais novo (desfalques),pendente,odd 1.90; novo 57% abaixo; confianca alta
-2026-11-30,OKC @ BKN,total,abaixo 224.5,metodo_totais novo (desfalques),pendente,odd 1.91; novo 59% abaixo; confianca alta
-2026-11-30,LAL @ HOU,total,abaixo 222.5,metodo_totais novo (desfalques),pendente,odd 1.87; novo 56% abaixo; confianca media
+2026-11-30,WSH @ CHA,total,abaixo 213.5,metodo_totais novo (desfalques),errou,odd 1.91; novo 59% abaixo; confianca alta; total 218
+2026-11-30,DEN @ DET,total,abaixo 218.5,metodo_totais novo (desfalques),acertou,odd 1.90; novo 57% abaixo; confianca alta; total 211
+2026-11-30,OKC @ BKN,total,abaixo 224.5,metodo_totais novo (desfalques),acertou,odd 1.91; novo 59% abaixo; confianca alta; total 210
+2026-11-30,LAL @ HOU,total,abaixo 222.5,metodo_totais novo (desfalques),acertou,odd 1.87; novo 56% abaixo; confianca media; total 215
 2026-11-30,BOS @ DAL,total,abaixo 219.5,metodo_totais novo (desfalques),pendente,odd 1.90; novo 54% abaixo; confianca media
-2026-11-30,LAL @ HOU,jogador,Amen Thompson abaixo 1.5 roubos,linha da casa (modelo + frequencia),pendente,odd 1.54; modelo 75%; temporada 17/19; ult10 10/10
+2026-11-30,LAL @ HOU,jogador,Amen Thompson abaixo 1.5 roubos,linha da casa (modelo + frequencia),acertou,odd 1.54; modelo 75%; temporada 17/19; ult10 10/10; fez 0
 2026-11-30,BOS @ DAL,jogador,Derrick White abaixo 14.5 pontos,linha da casa (modelo + frequencia),pendente,odd 1.78; modelo 68%; temporada 13/19; ult10 8/10
-2026-11-30,WSH @ CHA,jogador,Coby White abaixo 3.5 rebotes,linha da casa (modelo + frequencia),pendente,odd 1.71; modelo 65%; temporada 8/11; ult10 7/10
-2026-11-30,DEN @ DET,jogador,Isaiah Joe abaixo 2.5 rebotes,linha da casa (modelo + frequencia),pendente,odd 2.17; modelo 66%; temporada 7/9; ult10 7/9
-2026-11-30,OKC @ BKN,vencedor,OKC vence,opiniao (mercado + desfalques),pendente,odd 1.28; ~73%
-2026-11-30,WSH @ CHA,vencedor,CHA vence,opiniao (mercado + desfalques),pendente,odd 1.59; ~60%
+2026-11-30,WSH @ CHA,jogador,Coby White abaixo 3.5 rebotes,linha da casa (modelo + frequencia),acertou,odd 1.71; modelo 65%; temporada 8/11; ult10 7/10; fez 2
+2026-11-30,DEN @ DET,jogador,Isaiah Joe abaixo 2.5 rebotes,linha da casa (modelo + frequencia),errou,odd 2.17; modelo 66%; temporada 7/9; ult10 7/9; fez 8
+2026-11-30,OKC @ BKN,vencedor,OKC vence,opiniao (mercado + desfalques),acertou,odd 1.28; ~73%; OKC 109 x 101 BKN
+2026-11-30,WSH @ CHA,vencedor,CHA vence,opiniao (mercado + desfalques),acertou,odd 1.59; ~60%; WSH 103 x 115 CHA
 2026-11-30,BOS @ DAL,vencedor,BOS vence,opiniao (mercado + desfalques),pendente,odd 1.69; ~57%
-2026-11-30,DEN @ DET,vencedor,DET vence,opiniao (mercado + desfalques),pendente,odd 1.72; ~57%
-2026-11-30,LAL @ HOU,vencedor,HOU vence,opiniao (mercado + desfalques),pendente,odd 1.38; ~70%
-2026-11-30,SA @ MIL,vencedor,SA vence,opiniao (mercado + desfalques),pendente,odd 1.13; ~83%
+2026-11-30,DEN @ DET,vencedor,DET vence,opiniao (mercado + desfalques),acertou,odd 1.72; ~57%; DEN 99 x 112 DET
+2026-11-30,LAL @ HOU,vencedor,HOU vence,opiniao (mercado + desfalques),acertou,odd 1.38; ~70%; LAL 105 x 110 HOU
+2026-11-30,SA @ MIL,vencedor,SA vence,opiniao (mercado + desfalques),errou,odd 1.13; ~83%; SA 125 x 132 MIL
 2026-11-30,NO @ SAC,vencedor,NO vence,opiniao (mercado + desfalques),pendente,odd 1.68; ~57%
