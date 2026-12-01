@@ -118,3 +118,12 @@ fica no repositório apenas como ferramenta de consulta.
 - Vencedores (opinião) 6-4: MIA, LAL, SA, POR, GS, MIN certos; PHX, DET, NY, DEN errados.
 - Jogadores linha da casa 3-1: Barnes, Poeltl, Graves certos; Dosunmu u5.5 ast errou (6,
   duas assistências no lixo do 4º quarto). Handicap CLE +1.5 errou.
+
+## Resultado final 30/11: 12 acertos, 4 erros (75%)
+- Totais 3-2 (todos abaixo): DEN@DET 211, OKC@BKN 210, LAL@HOU 215 certos; WSH@CHA 218 (linha 213.5)
+  e BOS@DAL 226 (linha 219.5) errados. WSH@CHA estava 189 a 5min do fim e estourou no garbage time.
+- Jogadores linha da casa 3-1: Amen Thompson u1.5 roubos, D. White u14.5, Coby White u3.5 reb certos;
+  Isaiah Joe u2.5 reb errou (8 rebotes: com 5 titulares do DEN fora, os reservas jogam mais minutos —
+  desfalque do ADVERSÁRIO muda o jogo de rebote, rever filtro).
+- Vencedores 6-1: só SA errou (Wembanyama e Harper fora, anunciados depois da análise).
+- Lição: reconferir lesões até 1h antes; desfalques grandes anunciados tarde mudam lado e props.
