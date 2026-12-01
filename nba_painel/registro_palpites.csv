@@ -147,3 +147,18 @@ data,jogo,mercado,palpite,metodo,resultado,observacao
 2026-11-30,LAL @ HOU,vencedor,HOU vence,opiniao (mercado + desfalques),acertou,odd 1.38; ~70%; LAL 105 x 110 HOU
 2026-11-30,SA @ MIL,vencedor,SA vence,opiniao (mercado + desfalques),errou,odd 1.13; ~83%; SA 125 x 132 MIL
 2026-11-30,NO @ SAC,vencedor,NO vence,opiniao (mercado + desfalques),acertou,odd 1.68; ~57%; NO 113 x 105 SAC
+2026-12-01,TOR @ HOU,total,abaixo 214.5,metodo_totais novo (desfalques),pendente,odd 1.90; novo 59% abaixo; confianca alta
+2026-12-01,MIN @ POR,total,abaixo 216.5,metodo_totais novo (desfalques),pendente,odd 1.90; novo 57% abaixo; confianca alta
+2026-12-01,LAC @ PHX,total,abaixo 222.5,metodo_totais novo (desfalques),pendente,odd 1.89; novo 59% abaixo; confianca media
+2026-12-01,IND @ CLE,total,abaixo 238.5,metodo_totais novo (desfalques),pendente,odd 1.94; novo 54% abaixo; confianca media
+2026-12-01,TOR @ HOU,jogador,Kevin Durant abaixo 5.5 rebotes,linha da casa (modelo + frequencia),pendente,odd 1.67; modelo 66%; temporada 14/21; ult10 8/10
+2026-12-01,ATL @ MIA,jogador,Jalen Johnson abaixo 1.5 bolas de 3,linha da casa (modelo + frequencia),pendente,odd 1.56; modelo 72%; temporada 11/16; ult10 8/10
+2026-12-01,ATL @ MIA,jogador,Kingston Flemings abaixo 3.5 rebotes,linha da casa (modelo + frequencia),pendente,odd 1.63; modelo 69%; temporada 11/15; ult10 9/10
+2026-12-01,NY @ CHI,vencedor,NY vence,opiniao (mercado + desfalques),pendente,odd 1.29; ~73%
+2026-12-01,TOR @ HOU,vencedor,HOU vence,opiniao (mercado + desfalques),pendente,odd 1.40; ~68%
+2026-12-01,LAC @ PHX,vencedor,PHX vence,opiniao (mercado + desfalques),pendente,odd 1.38; ~68%
+2026-12-01,UTAH @ GS,vencedor,GS vence,opiniao (mercado + desfalques),pendente,odd 1.54; ~63%
+2026-12-01,MEM @ PHI,vencedor,PHI vence,opiniao (mercado + desfalques),pendente,odd 1.55; ~63%
+2026-12-01,IND @ CLE,vencedor,CLE vence,opiniao (mercado + desfalques),pendente,odd 1.60; ~60%
+2026-12-01,ATL @ MIA,vencedor,MIA vence,opiniao (mercado + desfalques),pendente,odd 1.59; ~60%
+2026-12-01,MIN @ POR,vencedor,POR vence,opiniao (mercado + desfalques),pendente,odd 1.73; ~57%
