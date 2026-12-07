@@ -127,3 +127,12 @@ fica no repositório apenas como ferramenta de consulta.
   desfalque do ADVERSÁRIO muda o jogo de rebote, rever filtro).
 - Vencedores 6-1: só SA errou (Wembanyama e Harper fora, anunciados depois da análise).
 - Lição: reconferir lesões até 1h antes; desfalques grandes anunciados tarde mudam lado e props.
+
+## Resultado final 01/12: 5 acertos, 10 erros (33%) — pior dia
+- Totais 2-2: LAC@PHX u222.5 (198) e IND@CLE u238.5 (231) certos; TOR@HOU u214.5 (233) e
+  MIN@POR u216.5 (217, por meio ponto) errados. Os dois "alta" erraram.
+- Jogadores 0-3: Durant u5.5 reb (6), Jalen Johnson u1.5 3pts (2), Flemings u3.5 reb (4). Todos
+  perderam por 1 unidade. Placar dos jogadores na linha da casa desde 29/11: 6-5 (55%) com odd média
+  ~1.65 → prejuízo. Jogador segue só como teste, com aposta pequena.
+- Vencedores 3-5: azarões venceram (CHI, LAC, UTAH, IND, MIN).
+- Acumulado 29/11-01/12: totais 9-6 (60%), vencedores 15-10 (60%), jogadores 6-5.

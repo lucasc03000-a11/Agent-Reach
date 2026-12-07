@@ -147,18 +147,27 @@ data,jogo,mercado,palpite,metodo,resultado,observacao
 2026-11-30,LAL @ HOU,vencedor,HOU vence,opiniao (mercado + desfalques),acertou,odd 1.38; ~70%; LAL 105 x 110 HOU
 2026-11-30,SA @ MIL,vencedor,SA vence,opiniao (mercado + desfalques),errou,odd 1.13; ~83%; SA 125 x 132 MIL
 2026-11-30,NO @ SAC,vencedor,NO vence,opiniao (mercado + desfalques),acertou,odd 1.68; ~57%; NO 113 x 105 SAC
-2026-12-01,TOR @ HOU,total,abaixo 214.5,metodo_totais novo (desfalques),pendente,odd 1.90; novo 59% abaixo; confianca alta
-2026-12-01,MIN @ POR,total,abaixo 216.5,metodo_totais novo (desfalques),pendente,odd 1.90; novo 57% abaixo; confianca alta
-2026-12-01,LAC @ PHX,total,abaixo 222.5,metodo_totais novo (desfalques),pendente,odd 1.89; novo 59% abaixo; confianca media
-2026-12-01,IND @ CLE,total,abaixo 238.5,metodo_totais novo (desfalques),pendente,odd 1.94; novo 54% abaixo; confianca media
-2026-12-01,TOR @ HOU,jogador,Kevin Durant abaixo 5.5 rebotes,linha da casa (modelo + frequencia),pendente,odd 1.67; modelo 66%; temporada 14/21; ult10 8/10
-2026-12-01,ATL @ MIA,jogador,Jalen Johnson abaixo 1.5 bolas de 3,linha da casa (modelo + frequencia),pendente,odd 1.56; modelo 72%; temporada 11/16; ult10 8/10
-2026-12-01,ATL @ MIA,jogador,Kingston Flemings abaixo 3.5 rebotes,linha da casa (modelo + frequencia),pendente,odd 1.63; modelo 69%; temporada 11/15; ult10 9/10
-2026-12-01,NY @ CHI,vencedor,NY vence,opiniao (mercado + desfalques),pendente,odd 1.29; ~73%
-2026-12-01,TOR @ HOU,vencedor,HOU vence,opiniao (mercado + desfalques),pendente,odd 1.40; ~68%
-2026-12-01,LAC @ PHX,vencedor,PHX vence,opiniao (mercado + desfalques),pendente,odd 1.38; ~68%
-2026-12-01,UTAH @ GS,vencedor,GS vence,opiniao (mercado + desfalques),pendente,odd 1.54; ~63%
-2026-12-01,MEM @ PHI,vencedor,PHI vence,opiniao (mercado + desfalques),pendente,odd 1.55; ~63%
-2026-12-01,IND @ CLE,vencedor,CLE vence,opiniao (mercado + desfalques),pendente,odd 1.60; ~60%
-2026-12-01,ATL @ MIA,vencedor,MIA vence,opiniao (mercado + desfalques),pendente,odd 1.59; ~60%
-2026-12-01,MIN @ POR,vencedor,POR vence,opiniao (mercado + desfalques),pendente,odd 1.73; ~57%
+2026-12-01,TOR @ HOU,total,abaixo 214.5,metodo_totais novo (desfalques),errou,odd 1.90; novo 59% abaixo; confianca alta; total 233
+2026-12-01,MIN @ POR,total,abaixo 216.5,metodo_totais novo (desfalques),errou,odd 1.90; novo 57% abaixo; confianca alta; total 217
+2026-12-01,LAC @ PHX,total,abaixo 222.5,metodo_totais novo (desfalques),acertou,odd 1.89; novo 59% abaixo; confianca media; total 198
+2026-12-01,IND @ CLE,total,abaixo 238.5,metodo_totais novo (desfalques),acertou,odd 1.94; novo 54% abaixo; confianca media; total 231
+2026-12-01,TOR @ HOU,jogador,Kevin Durant abaixo 5.5 rebotes,linha da casa (modelo + frequencia),errou,odd 1.67; modelo 66%; temporada 14/21; ult10 8/10; fez 6
+2026-12-01,ATL @ MIA,jogador,Jalen Johnson abaixo 1.5 bolas de 3,linha da casa (modelo + frequencia),errou,odd 1.56; modelo 72%; temporada 11/16; ult10 8/10; fez 2
+2026-12-01,ATL @ MIA,jogador,Kingston Flemings abaixo 3.5 rebotes,linha da casa (modelo + frequencia),errou,odd 1.63; modelo 69%; temporada 11/15; ult10 9/10; fez 4
+2026-12-01,NY @ CHI,vencedor,NY vence,opiniao (mercado + desfalques),errou,odd 1.29; ~73%; NY 117 x 123 CHI
+2026-12-01,TOR @ HOU,vencedor,HOU vence,opiniao (mercado + desfalques),acertou,odd 1.40; ~68%; TOR 114 x 119 HOU
+2026-12-01,LAC @ PHX,vencedor,PHX vence,opiniao (mercado + desfalques),errou,odd 1.38; ~68%; LAC 104 x 94 PHX
+2026-12-01,UTAH @ GS,vencedor,GS vence,opiniao (mercado + desfalques),errou,odd 1.54; ~63%; UTAH 114 x 110 GS
+2026-12-01,MEM @ PHI,vencedor,PHI vence,opiniao (mercado + desfalques),acertou,odd 1.55; ~63%; MEM 97 x 103 PHI
+2026-12-01,IND @ CLE,vencedor,CLE vence,opiniao (mercado + desfalques),errou,odd 1.60; ~60%; IND 124 x 107 CLE
+2026-12-01,ATL @ MIA,vencedor,MIA vence,opiniao (mercado + desfalques),acertou,odd 1.59; ~60%; ATL 100 x 105 MIA
+2026-12-01,MIN @ POR,vencedor,POR vence,opiniao (mercado + desfalques),errou,odd 1.73; ~57%; MIN 113 x 104 POR
+2026-12-07,CHA @ TOR,total,abaixo 206.5,metodo_totais novo (desfalques),pendente,odd 1.92; novo 57% abaixo; confianca alta
+2026-12-07,MIA @ IND,total,abaixo 234.5,metodo_totais novo (desfalques),pendente,odd 1.88; novo 55% abaixo; confianca media
+2026-12-07,MIA @ IND,jogador,Kelly Oubre Jr. abaixo 4.5 rebotes,linha da casa (modelo + frequencia),pendente,odd 1.64; modelo 69%; temporada 16/20; ult10 7/10
+2026-12-07,GS @ NO,jogador,Jeremiah Fears abaixo 1.5 bolas de 3,linha da casa (modelo + frequencia),pendente,odd 1.69; modelo 68%; temporada 17/23; ult10 7/10
+2026-12-07,CHA @ TOR,jogador,Jamal Shead acima 4.5 assistencias,linha da casa (modelo + frequencia),pendente,odd 1.65; modelo 85%; temporada 17/21; ult10 7/10
+2026-12-07,CHA @ TOR,vencedor,TOR vence,opiniao (mercado + desfalques),pendente,odd 1.42; ~65%
+2026-12-07,MIA @ IND,vencedor,IND vence,opiniao (mercado + desfalques),pendente,odd 1.57; ~60%
+2026-12-07,GS @ NO,vencedor,GS vence,opiniao (mercado + desfalques),pendente,odd 1.64; ~57%
+2026-12-07,BKN @ CHI,vencedor,CHI vence,opiniao (mercado + desfalques),pendente,odd 1.70; ~57%
