@@ -136,3 +136,14 @@ fica no repositório apenas como ferramenta de consulta.
   ~1.65 → prejuízo. Jogador segue só como teste, com aposta pequena.
 - Vencedores 3-5: azarões venceram (CHI, LAC, UTAH, IND, MIN).
 - Acumulado 29/11-01/12: totais 9-6 (60%), vencedores 15-10 (60%), jogadores 6-5.
+
+## Resultado 07/12: 4 acertos, 5 erros
+- Totais 0-2: CHA@TOR u206.5 (228) e MIA@IND u234.5 (248, Pacers 138 pontos).
+- Jogadores 1-2: Shead o4.5 ast certo (8); Oubre u4.5 reb (5) e Fears u1.5 3pts (2) erraram por 1.
+- Vencedores 3-1: TOR, IND, GS certos; CHI perdeu de 27 para o Nets.
+
+## Balanço 29/11 a 07/12 (lucro em unidades, 1 un por aposta)
+- Totais 9-8, +0.1 un (empate). Por confiança: "média" 6-2 (+3.4 un), "alta" 2-4 (-2.2 un).
+  Amostra pequena, mas a regra "alta = os dois modelos concordam" não está entregando o prometido.
+- Jogadores 7-7, -2.1 un (-15%): 5 dos 7 erros foram por exatamente 1 unidade. Suspender.
+- Vencedores 18-11 (62%), -1.4 un (-5%): acerta favoritos mas as odds baixas não pagam.

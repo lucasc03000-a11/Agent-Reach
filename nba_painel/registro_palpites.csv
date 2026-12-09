@@ -162,12 +162,12 @@ data,jogo,mercado,palpite,metodo,resultado,observacao
 2026-12-01,IND @ CLE,vencedor,CLE vence,opiniao (mercado + desfalques),errou,odd 1.60; ~60%; IND 124 x 107 CLE
 2026-12-01,ATL @ MIA,vencedor,MIA vence,opiniao (mercado + desfalques),acertou,odd 1.59; ~60%; ATL 100 x 105 MIA
 2026-12-01,MIN @ POR,vencedor,POR vence,opiniao (mercado + desfalques),errou,odd 1.73; ~57%; MIN 113 x 104 POR
-2026-12-07,CHA @ TOR,total,abaixo 206.5,metodo_totais novo (desfalques),pendente,odd 1.92; novo 57% abaixo; confianca alta
-2026-12-07,MIA @ IND,total,abaixo 234.5,metodo_totais novo (desfalques),pendente,odd 1.88; novo 55% abaixo; confianca media
-2026-12-07,MIA @ IND,jogador,Kelly Oubre Jr. abaixo 4.5 rebotes,linha da casa (modelo + frequencia),pendente,odd 1.64; modelo 69%; temporada 16/20; ult10 7/10
-2026-12-07,GS @ NO,jogador,Jeremiah Fears abaixo 1.5 bolas de 3,linha da casa (modelo + frequencia),pendente,odd 1.69; modelo 68%; temporada 17/23; ult10 7/10
-2026-12-07,CHA @ TOR,jogador,Jamal Shead acima 4.5 assistencias,linha da casa (modelo + frequencia),pendente,odd 1.65; modelo 85%; temporada 17/21; ult10 7/10
-2026-12-07,CHA @ TOR,vencedor,TOR vence,opiniao (mercado + desfalques),pendente,odd 1.42; ~65%
-2026-12-07,MIA @ IND,vencedor,IND vence,opiniao (mercado + desfalques),pendente,odd 1.57; ~60%
-2026-12-07,GS @ NO,vencedor,GS vence,opiniao (mercado + desfalques),pendente,odd 1.64; ~57%
-2026-12-07,BKN @ CHI,vencedor,CHI vence,opiniao (mercado + desfalques),pendente,odd 1.70; ~57%
+2026-12-07,CHA @ TOR,total,abaixo 206.5,metodo_totais novo (desfalques),errou,odd 1.92; novo 57% abaixo; confianca alta; total 228
+2026-12-07,MIA @ IND,total,abaixo 234.5,metodo_totais novo (desfalques),errou,odd 1.88; novo 55% abaixo; confianca media; total 248
+2026-12-07,MIA @ IND,jogador,Kelly Oubre Jr. abaixo 4.5 rebotes,linha da casa (modelo + frequencia),errou,odd 1.64; modelo 69%; temporada 16/20; ult10 7/10; fez 5
+2026-12-07,GS @ NO,jogador,Jeremiah Fears abaixo 1.5 bolas de 3,linha da casa (modelo + frequencia),errou,odd 1.69; modelo 68%; temporada 17/23; ult10 7/10; fez 2
+2026-12-07,CHA @ TOR,jogador,Jamal Shead acima 4.5 assistencias,linha da casa (modelo + frequencia),acertou,odd 1.65; modelo 85%; temporada 17/21; ult10 7/10; fez 8
+2026-12-07,CHA @ TOR,vencedor,TOR vence,opiniao (mercado + desfalques),acertou,odd 1.42; ~65%; CHA 111 x 117 TOR
+2026-12-07,MIA @ IND,vencedor,IND vence,opiniao (mercado + desfalques),acertou,odd 1.57; ~60%; MIA 110 x 138 IND
+2026-12-07,GS @ NO,vencedor,GS vence,opiniao (mercado + desfalques),acertou,odd 1.64; ~57%; GS 120 x 119 NO
+2026-12-07,BKN @ CHI,vencedor,CHI vence,opiniao (mercado + desfalques),errou,odd 1.70; ~57%; BKN 118 x 91 CHI
